@@ -1,0 +1,27 @@
+{
+  "name": "MmzMing's Gallery",
+  "title": "MmzMing's Afilmory",
+  "description": "A photo gallery built with Afilmory.",
+  "url": "https://gallery.mmzhiku.xyz/",
+  "accentColor": "#86c9ae",
+  "viewer": {
+    "regions": {
+      "accentSource": "system",
+      "labelPlacement": "edge"
+    }
+  },
+  "author": {
+    "name": "MmzMing",
+    "url": "https://github.com/MmzMing"
+  },
+  "social": {
+    "github": "MmzMing",
+    "twitter": ""
+  },
+  "map": ["maplibre"],
+  "mapStyle": "builtin",
+  "mapProjection": "mercator",
+  "telemetry": {
+    "vibeloft": false
+  }
+}
