@@ -20,7 +20,7 @@
   },
   "map": ["maplibre"],
   "mapStyle": "builtin",
-  "mapProjection": "mercator",
+  "mapProjection": "globe",
   "telemetry": {
     "vibeloft": false
   }
