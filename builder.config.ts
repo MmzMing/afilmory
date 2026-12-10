@@ -22,12 +22,20 @@ export default defineBuilderConfig(() => ({
   },
   system: {
     processing: {
-      defaultConcurrency: 6,
+      defaultConcurrency: 2,
       enableLivePhotoDetection: true,
     },
     observability: {
       showProgress: true,
       showDetailedStats: true,
+      performance: {
+        worker: {
+          workerCount: 2,
+          workerConcurrency: 1,
+          timeout: 120_000,
+          useClusterMode: false,
+        },
+      },
     },
   },
 }))
