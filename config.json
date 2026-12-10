@@ -21,6 +21,19 @@
   "map": ["maplibre"],
   "mapStyle": "builtin",
   "mapProjection": "globe",
+  "beian": {
+    "icp": {
+      "enabled": true,
+      "number": "粤ICP备2026073665号-1",
+      "link": "https://beian.miit.gov.cn/"
+    },
+    "police": {
+      "enabled": true,
+      "number": "粤公网安备44060602003342号",
+      "code": "44060602003342",
+      "icon": "https://beian.mps.gov.cn/img/logo01.dd7ff50e.png"
+    }
+  },
   "telemetry": {
     "vibeloft": false
   }
